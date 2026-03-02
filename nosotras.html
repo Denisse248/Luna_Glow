@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luna Glow - About Us</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+     <!-- Navigation Menu -->
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+<svg width="180" height="60" viewBox="0 0 300 100" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Moon -->
+  <circle cx="60" cy="50" r="30" fill="#A8D5BA"/>
+  <circle cx="70" cy="45" r="30" fill="white"/>
+
+  <!-- Leaf -->
+  <path d="M50 65 Q60 40 80 60 Q65 60 50 65" fill="#4CAF7A"/>
+
+  <!-- Text -->
+  <text x="110" y="55" font-family="Georgia, serif" font-size="32" fill="#3E6B57">
+    Luna
+  </text>
+  <text x="110" y="85" font-family="Arial, sans-serif" font-size="28" fill="#7BBFA1">
+    Glow
+  </text>
+
+</svg>
+    </a>
+        <nav>
+            <div class="menu-mobile" onclick="toggleMenu()">☰</div>
+            <ul class="menu-links" id="menuLinks">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="productos.html">PRODUCTS</a></li>
+                <li><a href="ofertas.html">OFFERS</a></li>
+                <li><a href="blog.html">BLOG</a></li>
+                <li><a href="nosotras.html">ABOUT US</a></li>
+                <li><a href="contacto.html">CONTACT</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="seccion">
+        <h2 class="seccion-titulo">About Us</h2>
+
+        <div style="max-width: 800px; margin: 0 auto; text-align: justify;">
+            
+            <h3 style="color: var(--verde-natural); font-size: 1.5rem; margin-bottom: 1rem;">Our Story</h3>
+            <p style="margin-bottom: 1.5rem;">
+                Luna Glow was born from the observation that many young women are looking for healthier and more environmentally responsible beauty products. 
+                Two friends passionate about beauty and sustainability decided to create a brand that combines quality, natural ingredients, and ethical commitment.
+            </p>
+            
+            <h3 style="color: var(--verde-natural); font-size: 1.5rem; margin-bottom: 1rem;">Our Purpose</h3>
+            <p style="margin-bottom: 1.5rem;">
+                To create a trustworthy, modern, and approachable brand that not only sells products, but also educates about facial care and the use of natural makeup. 
+                We want every woman to feel comfortable and confident in her beauty while caring for her skin and the planet.
+            </p>
+            
+            <h3 style="color: var(--verde-natural); font-size: 1.5rem; margin-bottom: 1rem;">Our Values</h3>
+            <ul style="margin-bottom: 1.5rem; padding-left: 1.5rem;">
+                <li><strong>Natural Ingredients:</strong> All our products are formulated with naturally derived ingredients and are free from harmful chemicals.</li>
+                <li><strong>Cruelty-Free:</strong> We never test on animals and only work with suppliers who share our commitment.</li>
+                <li><strong>Sustainability:</strong> We use recyclable packaging and strive to reduce our environmental impact at every step of the process.</li>
+                <li><strong>Education:</strong> We believe information is key to making conscious decisions about personal care.</li>
+            </ul>
+            
+            <h3 style="color: var(--verde-natural); font-size: 1.5rem; margin-bottom: 1rem;">Our Goal</h3>
+            <p style="margin-bottom: 1.5rem;">
+                In addition to selling natural cosmetics through our online store, we aim to build a community of women who share our values. 
+                We want to inspire more conscious beauty habits and show that it is possible to look good without compromising health 
+                or the environment.
+            </p>
+        </div>
+    </section>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById("menuLinks");
+            menu.classList.toggle("active");
+        }
+    </script>
+</body>
+</html>

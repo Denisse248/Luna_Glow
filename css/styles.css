@@ -1,0 +1,287 @@
+/* =========================
+   ESTILOS GENERALES
+========================= */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --beige-claro: #F5F0E6;
+    --rosado-suave: #F0D9E7;
+    --verde-natural: #8ABF8A;
+    --negro-suave: #333333;
+}
+
+body {
+    background-color: white;
+    color: var(--negro-suave);
+    line-height: 1.6;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+nav {
+    background-color: var(--beige-claro);
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+}
+
+/* Grid para centrar menú */
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+}
+
+/* Logo */
+.logo {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+/* Menú centrado */
+.menu-links {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    list-style: none;
+}
+
+.menu-links a {
+    text-decoration: none;
+    color: var(--negro-suave);
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.menu-links a:hover,
+.menu-links a.active {
+    color: var(--verde-natural);
+}
+
+/* Botón menú móvil */
+.menu-mobile {
+    display: none;
+    font-size: 1.6rem;
+    cursor: pointer;
+}
+
+/* =========================
+   SECCIONES
+========================= */
+.seccion {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+}
+
+.seccion-titulo {
+    font-size: 2rem;
+    color: var(--verde-natural);
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+/* =========================
+   BOTONES
+========================= */
+.boton-principal {
+    background-color: var(--rosado-suave);
+    color: var(--negro-suave);
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.boton-principal:hover {
+    background-color: var(--verde-natural);
+    color: white;
+}
+
+/* =========================
+   PRODUCTOS
+========================= */
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.producto-card {
+    background-color: var(--beige-claro);
+    padding: 1.5rem;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.producto-card:hover {
+    transform: translateY(-6px);
+}
+
+.producto-imagen {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 1rem;
+}
+
+.producto-nombre {
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.producto-precio {
+    color: var(--verde-natural);
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+/* =========================
+   BLOG
+========================= */
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.articulo-card {
+    border: 1px solid var(--beige-claro);
+    border-radius: 10px;
+    padding: 1.5rem;
+    transition: 0.3s ease;
+}
+
+.articulo-card:hover {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.articulo-titulo {
+    color: var(--verde-natural);
+    margin-bottom: 1rem;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+    background-color: var(--beige-claro);
+    padding: 2rem;
+    text-align: center;
+    margin-top: 4rem;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+
+    .nav-container {
+        grid-template-columns: auto auto;
+    }
+
+    .menu-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--beige-claro);
+        padding: 1rem 2rem;
+        gap: 1rem;
+        box-shadow: 0 3px 5px rgba(0,0,0,0.1);
+    }
+
+    .menu-links.active {
+        display: flex;
+    }
+
+    .menu-mobile {
+        display: block;
+        justify-self: end;
+    }
+    @media (max-width: 768px) {
+
+    .seccion {
+        margin: 2.5rem auto;
+        padding: 0 1.2rem;
+    }
+
+    .seccion-titulo {
+        font-size: 1.6rem;
+        margin-bottom: 1.5rem;
+    }
+}
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    p {
+        font-size: 0.95rem;
+    }
+}
+@media (max-width: 768px) {
+
+    .productos-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .producto-card {
+        padding: 1.2rem;
+    }
+
+    .producto-imagen {
+        height: 180px;
+    }
+}
+@media (max-width: 768px) {
+
+    .blog-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .articulo-card {
+        padding: 1.2rem;
+    }
+}
+@media (max-width: 768px) {
+
+    .boton-principal {
+        width: 100%;
+        text-align: center;
+        padding: 1rem;
+        font-size: 1rem;
+    }
+}
+}
+h1, h2, p {
+    font-family: 'Playfair Display', serif;
+}
